@@ -1,0 +1,13 @@
+Step 1 — Start Raspberry Pi
+python raspberry_pi.py
+Step 2 — Start AI Scheduler Laptop
+python ai_scheduler.py
+Step 3 — Start Laptop Cameras
+
+Laptop 2:
+
+python camera_sender.py
+
+Laptop 3:
+
+python camera_sender.py
